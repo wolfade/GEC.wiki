@@ -9,3 +9,4 @@
 * 이전에는 통계 기반 번역의 교정 시스템이 주류였으나, 현재는 EncDec 구조의 신경망 시스템이 대세
 * 아래 논문들을 읽으며 하나씩 정리
 1. [Grammatical error correction using neural machine translation](https://www.aclweb.org/anthology/N16-1042.pdf)
+> pytorch: https://github.com/MaximumEntropy/Seq2Seq-PyTorch/blob/master/model.py
